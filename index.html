@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Cell Phone Site</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+  <style>
+    body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f4f4f4;
+}
+
+header {
+    background-color: #333;
+    color: white;
+    padding: 1rem;
+    text-align: center;
+}
+
+nav ul {
+    list-style: none;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    gap: 1rem;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+}
+
+main {
+    padding: 1rem;
+    max-width: 100%;
+}
+
+.phone-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1rem;
+}
+
+.phone-item {
+    background: white;
+    padding: 1rem;
+    border-radius: 8px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    flex: 1 1 300px; /* Responsive on phones */
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+}
+
+footer {
+    background-color: #333;
+    color: white;
+    text-align: center;
+    padding: 1rem;
+    margin-top: 2rem;
+}
+
+/* Mobile-specific adjustments */
+@media (max-width: 600px) {
+    nav ul {
+        flex-direction: column;
+    }
+    .phone-item {
+        flex: 1 1 100%;
+    }
+}
+  </style>
+<body>
+    <header>
+        <h1>Welcome to Cell Phone World</h1>
+        <nav>
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#phones">Phones</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+    
+    <main>
+        <section id="home">
+            <h2>Latest Cell Phones</h2>
+            <p>Discover the best mobile devices for your needs.</p>
+            <img src="https://via.placeholder.com/300x200?text=Phone+Image" alt="Sample Phone" style="max-width: 100%; height: auto;">
+        </section>
+        
+        <section id="phones">
+            <h2>Featured Phones</h2>
+            <div class="phone-list">
+                <div class="phone-item">
+                    <h3>Model A</h3>
+                    <p>$299 - Great battery life.</p>
+                </div>
+                <div class="phone-item">
+                    <h3>Model B</h3>
+                    <p>$399 - High-speed camera.</p>
+                </div>
+            </div>
+        </section>
+        
+        <section id="contact">
+            <h2>Contact Us</h2>
+            <form>
+                <label for="name">Name:</label>
+                <input type="text" id="name" name="name" required>
+                <label for="email">Email:</label>
+                <input type="email" id="email" name="email" required>
+                <button type="submit">Submit</button>
+            </form>
+        </section>
+    </main>
+    
+    <footer>
+        <p>&copy; 2023 My Cell Phone Site. All rights reserved.</p>
+    </footer>
+    
+    <script src="script.js"></script>
+</body>
+</html>
